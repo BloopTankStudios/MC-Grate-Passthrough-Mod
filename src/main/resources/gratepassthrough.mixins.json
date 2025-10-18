@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "net.blooptank.gratepassthrough.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"FluidMixin",
+		"BubbleColumnMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
